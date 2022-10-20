@@ -81,3 +81,5 @@ useEffect(()=>{
 ```
 
 5. Do not forget about setting PUBLIC_URL . 
+
+6. In development, refresh the page ( in angular it is auto refreshed)
